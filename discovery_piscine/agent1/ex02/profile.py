@@ -364,7 +364,7 @@ if __name__ == "__main__":
     # Exercise 02: process the first candidate only.
     # Exercise 03: update this to process all candidates.
     print(f"  Processing candidate 1/{len(candidates)}...")
-    user_prompt = USER_PROMPT_TEMPLATE.format(candidate_profile=candidates[0])
+    user_prompt = USER_PROMPT_TEMPLATE.format(candidate_profile=candidates[2])
     result = call_ai(SYSTEM_PROMPT, user_prompt)
 
     print()

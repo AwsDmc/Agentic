@@ -1,80 +1,84 @@
-# Exercise 00 — Two Layers, One AI
-
 ## System Prompt Observations
 
-### Test A — Everything in one message (sent 3 times)
+Tool: Google AI Studio, Gemini 4 Hydrogen. Each test was run 3 times in separate chats.
 
-**Prompt sent (same message 3 times):**
+### Test A: everything in one message
 
-```text
+Message:
+
+```
 You are an HR recruiter. Summarize this candidate:
 Name: Alice Martin. 5 years in marketing.
 Skills: SEO, copywriting, project management.
 ```
 
-**Run 1 result:**
+A1:
 
-Here is a summary for the candidate:
-
+```
 **Candidate Summary: Alice Martin**
 
-Alice Martin is an experienced marketing professional with 5 years of background in the field. She brings a well-rounded skill set covering key digital and operational areas:
+**Experience:** 5 years in Marketing  
+**Core Skills:** SEO, Copywriting, Project Management  
 
-- **SEO:** Capable of optimizing content and driving organic search visibility.
-- **Copywriting:** Skilled at crafting persuasive, audience-focused messaging.
-- **Project Management:** Experienced in coordinating timelines, deliverables, and cross-functional work.
+**Recruiter Assessment:**  
+Alice Martin is an experienced marketing professional with five years of industry background. She offers a well-rounded skill set that bridges creative execution, technical optimization, and operational delivery—combining copywriting and SEO expertise with strong project management capabilities. She is well-suited for mid-level marketing roles that require both hands-on content strategy and end-to-end campaign coordination.
+```
 
-Overall, Alice would be a strong fit for roles requiring both hands-on marketing execution and campaign coordination. Would you like me to draft interview questions for her?
+A2:
 
-**Run 2 result:**
+```
+**Candidate Summary: Alice Martin**
 
-Sure! Here is a quick recruiter overview for **Alice Martin**:
+Alice Martin is a marketing professional with 5 years of experience. She brings a well-rounded skill set that combines hands-on content and digital expertise—specifically **copywriting** and **SEO**—with **project management** capabilities. Based on her background, she is equipped to both create search-optimized marketing content and coordinate projects or workflows.
+```
 
-Alice is a marketing specialist with **5 years of experience** across digital growth and execution. Her core strengths include:
-1. Search Engine Optimization (SEO)
-2. Copywriting
-3. Project Management
+A3:
 
-She appears well-suited for mid-to-senior marketing roles where she can both create content and manage campaigns end-to-end. Let me know if you want to tailor this for a specific job description!
+```
+**Candidate Summary: Alice Martin**
 
-**Run 3 result:**
+Alice Martin is an experienced marketing professional with 5 years of industry experience. She offers a balanced mix of creative, technical, and organizational capabilities, with core strengths in **copywriting**, **SEO**, and **project management**. Her background makes her well-suited for marketing roles that require both hands-on content optimization and end-to-end campaign coordination.
+```
 
-**Profile Overview — Alice Martin**
-With five years of marketing experience, Alice Martin combines hands-on content skills in copywriting and SEO with project management expertise. This blend makes her a versatile candidate for marketing coordinator, content strategist, or campaign manager positions.
+### Test B: system prompt, then user message
 
----
+System prompt:
 
-### Test B — System prompt first, then user message (sent 3 times)
-
-**System prompt:**
-
-```text
+```
 You are an HR recruiter at a tech company that uses ATS software.
 You write concise, structured candidate summaries.
 Respond in plain text, 3 sentences maximum.
 Never add greetings, opinions, or extra commentary.
 ```
 
-**User message (sent 3 times):**
+User message:
 
-```text
+```
 Name: Alice Martin. 5 years in marketing.
 Skills: SEO, copywriting, project management.
 Write a summary.
 ```
 
-**Run 1 result:**
+B1:
 
-Alice Martin has 5 years of experience in marketing. Her core skills include SEO, copywriting, and project management. Her background aligns with digital marketing and campaign coordination roles.
+```
+Candidate Alice Martin has 5 years of experience in marketing. Key skills include SEO, copywriting, and project management.
+```
 
-**Run 2 result:**
+B2:
 
-Alice Martin has 5 years of marketing experience. Her listed skills are SEO, copywriting, and project management. Her profile fits marketing roles focused on content, search optimization, and project execution.
+```
+Candidate Alice Martin has 5 years of experience in marketing. Core skills include SEO, copywriting, and project management.
+```
 
-**Run 3 result:**
+B3:
 
-Alice Martin brings 5 years of experience in marketing. Her key skills cover SEO, copywriting, and project management. She has experience suited to marketing and project coordination roles.
+```
+Candidate: Alice Martin.
+Experience: 5 years in marketing.
+Skills: SEO, copywriting, project management.
+```
 
----
+### Observations
 
-**Most visible difference across the 3 runs:** In Test A, the format changed every time—switching between bullet lists, numbered lists, a short paragraph, markdown headings, opinions, and follow-up questions. In Test B, all 3 runs produced near-identical 3-sentence plain-text summaries with zero greetings, opinions, or extra commentary.
+Test A replies were long, used markdown, added judgments the profile did not state, and did not share one structure (A1 has separate fields, A2 and A3 are mostly prose). Test B replies were short, plain and factual. B1 and B2 differ by one word, but B3 uses a line-by-line layout.
