@@ -1,0 +1,5 @@
+## Data vs Invention
+
+Test B used Sophie's name and role (Operations Manager), the size of the company (120 employees), her current tools (Excel and paper-based patient records), her pain point (no centralized patient data system) and her deadline (the Q3 audit). Because every detail comes from her real situation, the email reads as written for her specifically, and she can see right away that the sender understood her problem. The Q3 audit also gives her a concrete reason to reply now, while Test A is full of placeholders like [Organization Name] and [X] hours that could be sent to anyone and would be ignored.
+
+Without the instruction "Do not invent any information that is not in the profile", the AI fills the gaps with made-up claims (in my test it added things like "audit-ready in weeks rather than months" and "growing"), which in a real sales email would be promises the company cannot back up and would damage trust.
