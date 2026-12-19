@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Awos Ba'oni — My AI Toolkit</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="eyebrow">42 Amman &middot; Discovery Piscine &middot; Agentic 4x0</p>
+            <p class="your-name">Awos Ba'oni</p>
+            <h1 class="dashboard-title">My AI Toolkit</h1>
+            <p class="tagline">Turning messy study notes into structured summaries and active-recall flashcards.</p>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- SKILLS.md Collection -->
+        <section class="skills-section">
+            <div class="section-header">
+                <h2 class="section-title">SKILLS.md Collection</h2>
+                <span class="section-count">6 specifications</span>
+            </div>
+            <div class="skills-grid">
+                <article class="skill-card">
+                    <span class="skill-badge">0x0</span>
+                    <h3 class="skill-title">Journalist</h3>
+                    <p class="skill-desc">Defines a journalist persona (specialty, publication, style, bio) to guide article titles, intros, and tone shifts.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-badge">1x0</span>
+                    <h3 class="skill-title">HR Recruiter</h3>
+                    <p class="skill-desc">Enforces consistent, ATS-friendly candidate summaries in fixed labeled fields or plain prose across profiles.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-badge">2x0</span>
+                    <h3 class="skill-title">Communications</h3>
+                    <p class="skill-desc">Combines journalist voice and HR structure with clear priority rules and few-shot style for bilingual job postings.</p>
+                </article>
+                <article class="skill-card">
+                    <span class="skill-badge">3x0</span>
+                    <h3 class="skill-title">Sales</h3>
+                    <p class="skill-desc">Grounds short outreach emails in real prospect data with strict no-invention rules and outdated-data handling.</p>
+                </article>
+                <article class="skill-card personal">
+                    <span class="skill-badge badge-teal">Task 01</span>
+                    <h3 class="skill-title">Study &amp; Lecture Note Summarizer</h3>
+                    <p class="skill-desc">Condenses raw notes into Core Idea, Key Takeaways, Action Items, and self-test questions.</p>
+                </article>
+                <article class="skill-card personal">
+                    <span class="skill-badge badge-teal">Task 02</span>
+                    <h3 class="skill-title">Flashcard &amp; Quiz Generator</h3>
+                    <p class="skill-desc">Converts summaries or notes into active-recall Q&amp;A flashcards with a review tip.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Tool Cards -->
+        <section class="tools-section">
+            <div class="section-header">
+                <h2 class="section-title">Live Tool Outputs</h2>
+                <span class="section-count">Run scripts in ex03/ to refresh</span>
+            </div>
+            <div class="tools-grid">
+
+                <div class="tool-card" id="tool-01">
+                    <div class="tool-header">
+                        <span class="tool-number">Tool 01</span>
+                        <h3 class="tool-name">Study &amp; Lecture Note Summarizer</h3>
+                    </div>
+                    <p class="tool-description">Transforms raw lecture notes or documentation into a concise 4-section study sheet with zero invented facts.</p>
+                    <div class="tool-output">
+                        <!-- TOOL_01_OUTPUT_START -->
+        <p class="output-meta">Last updated: 2026-12-19 21:19</p>
+        <h4 class="out-heading">Core Idea:</h4>
+        <p>HTTP status codes communicate the result of a request, indicating success, client errors, or server errors.</p>
+        <h4 class="out-heading">Key Takeaways:</h4>
+        <ul class="out-list">
+          <li>200 OK: request succeeded.</li>
+          <li>401 Unauthorized: missing or invalid authentication.</li>
+          <li>403 Forbidden: authenticated but lacking permission.</li>
+          <li>404 Not Found: resource does not exist.</li>
+          <li>429 Too Many Requests: rate limit exceeded; wait before retrying.</li>
+          <li>500 Internal Server Error: server‑side problem.</li>
+        </ul>
+        <h4 class="out-heading">Action Items:</h4>
+        <ul class="out-list">
+          <li>Review each listed status code and note typical scenarios where they appear.</li>
+          <li>Add handling for these codes in a simple HTTP client or API test script.</li>
+          <li>Create a quick reference table mapping code numbers to their meanings.</li>
+        </ul>
+        <h4 class="out-heading">Self-Test Questions:</h4>
+        <ol class="out-list">
+          <li>What does a 200 OK status indicate?</li>
+          <li>How do 401 Unauthorized and 403 Forbidden differ?</li>
+          <li>Which status code tells you to pause because of a rate limit?</li>
+        </ol>
+        <!-- TOOL_01_OUTPUT_END -->
+                    </div>
+                </div>
+
+                <div class="tool-card" id="tool-02">
+                    <div class="tool-header">
+                        <span class="tool-number">Tool 02</span>
+                        <h3 class="tool-name">Flashcard &amp; Quiz Generator</h3>
+                    </div>
+                    <p class="tool-description">Turns your study summary or notes into numbered active-recall Q&amp;A flashcards plus a targeted review tip.</p>
+                    <div class="tool-output">
+                        <!-- TOOL_02_OUTPUT_START -->
+        <p class="output-meta">Last updated: 2026-12-19 21:21</p>
+        <div class="flashcard-item">
+          <p class="flashcard-q"><strong>Q1:</strong> What does the 200 OK HTTP status code signify?</p>
+          <p class="flashcard-a"><strong>A1:</strong> It indicates that the request was successfully processed and the server returned the expected response.</p>
+        </div>
+        <div class="flashcard-item">
+          <p class="flashcard-q"><strong>Q2:</strong> When is a 401 Unauthorized response returned, and what does it mean?</p>
+          <p class="flashcard-a"><strong>A2:</strong> It is sent when authentication is missing or invalid, meaning the client must provide valid credentials.</p>
+        </div>
+        <div class="flashcard-item">
+          <p class="flashcard-q"><strong>Q3:</strong> How does a 403 Forbidden status differ from a 401 Unauthorized status?</p>
+          <p class="flashcard-a"><strong>A3:</strong> 403 means the client is authenticated but lacks permission to access the resource, whereas 401 indicates missing or invalid authentication.</p>
+        </div>
+        <div class="flashcard-item">
+          <p class="flashcard-q"><strong>Q4:</strong> What situation triggers a 429 Too Many Requests response, and what should the client do?</p>
+          <p class="flashcard-a"><strong>A4:</strong> It occurs when the client exceeds the rate limit; the client should pause and retry after the indicated wait time.</p>
+        </div>
+        <div class="flashcard-item">
+          <p class="flashcard-q"><strong>Q5:</strong> Which HTTP status code indicates a server-side problem, and what does it generally imply?</p>
+          <p class="flashcard-a"><strong>A5:</strong> 500 Internal Server Error signals an unexpected condition on the server that prevented it from fulfilling the request.</p>
+        </div>
+        <p class="review-tip"><strong>Review Tip:</strong> Remember that 401 concerns missing/invalid authentication, while 403 concerns lack of permission despite valid authentication.</p>
+        <!-- TOOL_02_OUTPUT_END -->
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p>Agentic 4x0 &mdash; Make It Yours &mdash; Awos Ba'oni &middot; Discovery Piscine AI &middot; 42 Amman</p>
+    </footer>
+
+</body>
+</html>
